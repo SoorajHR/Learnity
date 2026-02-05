@@ -1,0 +1,120 @@
+.testimonials {
+  margin: 70px auto;
+  padding: 0 40px;
+  max-width: 1100px;
+  position: relative;
+}
+
+.slider {
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
+.slider ul {
+  display: flex;
+  width: 400%;
+  transition: 0.5s ease;
+}
+
+.slider ul li {
+  list-style: none;
+  width: 25%;
+  padding: 14px;
+}
+
+.slide {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 26px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  color: #4d4d4d;
+  line-height: 1.6;
+  min-height: 210px;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.user-info img {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(33, 46, 160, 0.5);
+}
+
+.user-info h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #212ea0;
+}
+
+.user-info span {
+  font-size: 13px;
+  color: #777;
+}
+
+.nxt-btn,
+.back-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #212ea0;
+  z-index: 5;
+}
+
+.nxt-btn {
+  right: -10px;
+}
+
+.back-btn {
+  left: -10px;
+}
+
+@media (max-width: 900px) {
+  .testimonials {
+    padding: 0 20px;
+  }
+  .slider ul li {
+    padding: 10px;
+  }
+  .slide {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .testimonials {
+    padding: 0 15px;
+  }
+
+  .nxt-btn,
+  .back-btn {
+    top: auto;
+    bottom: -60px;
+    transform: none;
+    width: 40px;
+    height: 40px;
+  }
+
+  .back-btn {
+    left: 35%;
+  }
+
+  .nxt-btn {
+    right: 35%;
+  }
+
+  .slide {
+    min-height: auto;
+  }
+}

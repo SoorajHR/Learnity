@@ -1,0 +1,49 @@
+.hero-container {
+  width: 100%;
+  min-height: 100vh;
+  background:
+    linear-gradient(rgba(9, 30, 66, 0.6), rgba(9, 30, 66, 0.6)),
+    url("../../assets/herobg.png");
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 10% 60px;
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 800px;
+}
+
+.hero-text h1 {
+  font-size: clamp(32px, 5vw, 60px);
+  font-weight: 600;
+  line-height: 1.15;
+}
+
+.hero-text p {
+  max-width: 700px;
+  margin: 14px auto 0;
+  line-height: 1.6;
+  font-size: clamp(14px, 1.6vw, 18px);
+  opacity: 0.95;
+}
+
+@media (max-width: 900px) {
+  .hero-container {
+    padding: 90px 6% 50px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-container {
+    padding: 85px 5% 45px;
+  }
+
+  .hero-text p {
+    line-height: 1.7;
+  }
+}
